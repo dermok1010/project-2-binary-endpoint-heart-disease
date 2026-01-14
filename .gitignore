@@ -1,0 +1,12 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data (keep raw data out of repo if possible)
+data/*.zip
+data/*.csv
+data/*.txt
+
+# OS
+.DS_Store
